@@ -1,0 +1,130 @@
+/* Kontener główny */
+.admin-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #1a1a1a; /* Ciemne tło */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  font-family: "Saira", sans-serif;
+  color: #e0e0e0; /* Jasny tekst */
+  border: 1px solid #333;
+}
+
+.admin-container h1 {
+  text-align: center;
+  color: crimson; /* Akcent */
+  margin-bottom: 25px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 15px;
+}
+
+.admin-container h2 {
+    color: #f0f0f0;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 5px solid crimson;
+    padding-left: 10px;
+}
+
+/* Formularz */
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 100%;
+  align-items: center; /* Wyśrodkowanie pól */
+}
+
+.admin-form input,
+.admin-form textarea, 
+.admin-form select {
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 90%; /* Zwiększenie szerokości pól */
+  background-color: #222; /* Tło pól */
+  color: #e0e0e0; /* Kolor tekstu w polu */
+  font-size: 16px;
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus,
+.admin-form select:focus {
+  border-color: crimson;
+  box-shadow: 0 0 5px rgba(220, 20, 60, 0.5);
+  outline: none;
+}
+
+.admin-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Przycisk dodaj */
+.admin-form button[type="submit"] {
+    background-color: crimson;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 90%;
+}
+
+.admin-form button[type="submit"]:hover {
+    background-color: #b3163a; /* Ciemniejszy czerwony */
+    transform: translateY(-1px);
+}
+
+
+/* Tabela części */
+.parts-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #252525; /* Ciemne tło tabeli */
+  border-radius: 8px;
+  overflow: hidden;
+  color: #e0e0e0;
+}
+
+.parts-table th,
+.parts-table td {
+    padding: 12px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.parts-table th {
+  background: #333; /* Ciemniejsze tło nagłówka tabeli */
+  color: crimson;
+  font-weight: 600;
+  border-bottom: 2px solid crimson;
+}
+
+.parts-table tr:hover {
+  background: #2f2f2f; /* Efekt hover na wierszach */
+}
+
+/* Przycisk usuń */
+.delete-btn {
+  background-color: #555; /* Neutralny kolor dla usunięcia */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #ff3333; /* Czerwony na hover */
+}

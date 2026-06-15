@@ -1,0 +1,77 @@
+.carsList {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    color: white; /* Ustawienie koloru tekstu, jeśli tło jest ciemne */
+}
+
+.carsList h2 {
+    color: crimson;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Główne style dla listy modeli */
+.carsList ul {
+    list-style: none; /* Usuwamy domyślne punktory */
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centrowanie wszystkich elementów na stronie */
+    gap: 30px;
+}
+
+.carsList li {
+    background-color: #1a1a1a; /* Ciemne tło dla pojedynczego elementu */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.carsList li:hover {
+    transform: translateY(-5px); /* Efekt podniesienia przy najechaniu */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Styl przycisku/kontenera modelu */
+.carButton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 15px;
+    width: 220px; /* Stała szerokość elementu na liście */
+    min-height: 180px;
+}
+
+/* Styl zdjęcia samochodu */
+.carButton img {
+    width: 100%;
+    max-height: 120px; /* Ograniczenie wysokości dla spójności */
+    object-fit: contain; /* Utrzymanie proporcji i dopasowanie */
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+/* Nazwa samochodu */
+.carName {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    margin-top: auto; /* Wyrównanie nazwy na dole */
+}
+
+.carName span {
+    color: #aaaaaa; /* Delikatniejszy kolor dla nazwy marki */
+    font-weight: normal;
+}
+
+/* Styl dla braku danych */
+.carsList p {
+    color: #aaa;
+    margin-top: 20px;
+}

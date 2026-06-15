@@ -1,0 +1,61 @@
+/* Style dla AdminLayout.jsx (Nawigacja w panelu admina) */
+.admin-page-container {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.admin-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 18px 30px;
+    background-color: #1a1a1a; /* Ciemny granat/szary */
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    border-left: 5px solid crimson; /* Akcent kolorystyczny */
+}
+
+.admin-nav a {
+    color: #ecf0f1; /* Jasny tekst */
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-nav a:hover {
+    color: white;
+}
+
+.admin-nav a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: crimson;
+    opacity: 0.8;
+    transition: left 0.3s ease;
+    z-index: 0;
+    border-radius: 6px;
+}
+
+.admin-nav a:hover::before {
+    left: 0;
+}
+
+.admin-nav a span {
+    position: relative;
+    z-index: 1;
+}
+
+.admin-content {
+    padding: 20px 0;
+}

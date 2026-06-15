@@ -1,0 +1,115 @@
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  /* Bezpieczna wysokość uwzględniająca obecność nagłówka i stopki */
+  min-height: calc(100vh - 200px); 
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.glass-panel {
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+  text-align: center;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.glass-panel h2 {
+  margin-top: 0;
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+  color: #ccc;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #fff;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border 0.3s, background 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #e50914; /* Charakterystyczny czerwony akcent Flydes */
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.toggle-link {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #aaa;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.toggle-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.message {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.message.error { 
+  background: rgba(235, 9, 20, 0.15); 
+  border: 1px solid #e50914; 
+  color: #ff4d4d;
+}
+
+.message.success { 
+  background: rgba(40, 167, 69, 0.15); 
+  border: 1px solid #28a745; 
+  color: #2ebd59;
+}

@@ -1,0 +1,132 @@
+/* GLOBAL FOOTER */
+.global-footer {
+    width: 100%;
+    height: 70px; /* Zgodne z marginesem body/main-content */
+    background-color: #1e1d1d;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.7);
+    color: #a0a0a0; /* Jasny tekst */
+    
+    /* ⬇️ KLUCZOWE ZMIANY DLA WYRÓWNANIA I PRZYKLEJENIA */
+    position: fixed; /* Przyklejenie do dolnej krawędzi */
+    bottom: 0;      
+    left: 0;        
+    z-index: 999;
+    font-size: 12px;
+    display: flex; /* Użycie Flexbox dla wyrównania wewnętrznych div'ów */
+    justify-content: space-between; /* Przestrzeń między lewą a prawą stroną */
+    align-items: center; /* Centrowanie w pionie */
+    padding: 0 40px; /* Dodanie wewnętrznego marginesu po bokach */
+}
+
+.global-footer p {
+    margin: 1px 0; /* Minimalny margines między linijkami tekstu */
+}
+
+/* ⬇️ Wyrównanie praw autorskich do prawej */
+.footer-copyright {
+    text-align: right;
+    max-width: 40%; /* Ograniczenie szerokości, aby nie nachodziło na kontakt */
+}
+
+.footer-contact {
+    text-align: left;
+}
+
+/* Styling licznika przedmiotów w koszyku */
+.cart-link {
+    position: relative; /* Pozwala na pozycjonowanie span */
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px; /* Przesunięcie w górę */
+    right: -10px; /* Przesunięcie w prawo */
+    background-color: crimson; /* Kolor tła licznika */
+    color: white;
+    border-radius: 50%; /* Kształt kółka */
+    padding: 2px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+    line-height: 1.2;
+    z-index: 10;
+}
+
+
+/* podstawowe style */
+.global-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo {
+    width: 100px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: rotate(-3deg);
+}
+
+  
+  .main-nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  
+  .main-nav a {
+    text-decoration: none;
+  }
+  
+  /* 🔥 RESPONSYWNOŚĆ (telefon) */
+  @media (max-width: 1000px) {
+    .logo-container {
+      display: none; /* 🔥 ukrywa logo + FLYDES */
+    }
+  
+    .main-nav {
+      width: 100%;
+      justify-content: space-around;
+      gap: 1px;
+    }
+  
+    .main-nav a {
+      font-size: 12px;
+    }
+  
+    .ai {
+      font-size: 18px; /* 🤖 większy */
+    }
+  }
+
+.chat {
+    cursor: pointer;
+    background-color: #3a3a3acb;
+    border-radius: 10px;
+    border: 1px rgb(141, 139, 139) solid;
+    width: 60px;
+    height: 60px;
+    overflow: hidden;
+
+    position: fixed;   /* ZMIANA */
+    bottom: 20px;
+    right: 20px;
+
+    font-size: 40px;
+    color: white;
+    z-index: 1005;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

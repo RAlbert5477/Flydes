@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1779790864206",
+    "email": "test@op.pl",
+    "password": "$2b$10$Wd5t8Q1Rgt5eWj7PKDqzrulSdM.S1aLxpWHqZw6fcdYaMFKmmi.Xi",
+    "vehicle": {
+      "vin": "4555666`",
+      "make": "bmw",
+      "model": ""
+    }
+  },
+  {
+    "id": "1779791272132",
+    "email": "albert@op.pl",
+    "password": "$2b$10$2nZPv5ERX.HEBhex6c13du16EnXZChcFcZ/v770nKHGEw.keHHhI2",
+    "vehicle": {
+      "vin": "",
+      "make": "",
+      "model": ""
+    }
+  },
+  {
+    "id": "1779791670720",
+    "email": "pietras@op.pl",
+    "password": "$2b$10$cKbY2j1rCLMOt6djhFPc6OXLfJzOuKACF6HoF1OkcHdOMaK/UbJRO",
+    "vehicle": {
+      "vin": "WVWZZZ3CZGE004562",
+      "make": "BMW",
+      "model": "E46"
+    }
+  },
+  {
+    "id": "1779792613897",
+    "email": "test2@op.pl",
+    "password": "$2b$10$r0DU4Zl2hrMy4oDPrrm2JusDqCKO8mb34BUsHgMSrT4ryDVvbA5jO",
+    "vehicle": {
+      "vin": "",
+      "make": "",
+      "model": ""
+    }
+  },
+  {
+    "id": "1779792977445",
+    "email": "maks@wp.pl",
+    "password": "$2b$10$v2pG1eeSftfQgIEydY50v.YQgMJq.T4PKjXhBSmIPFrKQA4/pRN2W",
+    "vehicle": {
+      "vin": "",
+      "make": "",
+      "model": ""
+    },
+    "visitCount": 1
+  },
+  {
+    "id": "1781182973619",
+    "email": "test123@op.pl",
+    "password": "$2b$10$b37ejKq.xh7RJGtRk1CSleUttKVscxUphuZtuC7mo1R75BLI/IFSC",
+    "vehicle": {
+      "vin": "12345678901234567",
+      "make": "bmw",
+      "model": "e46"
+    },
+    "visitCount": 1
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "userId": "1779790864206",
+    "email": "test@op.pl",
+    "loginTime": "2026-05-10T14:21:48.870Z",
+    "status": "FALSE"
+  },
+  {
+    "userId": "1779791272132",
+    "email": "albert@op.pl",
+    "loginTime": "2026-05-16T17:27:57.030Z",
+    "status": "FALSE"
+  },
+  {
+    "userId": "1779791670720",
+    "email": "pietras@op.pl",
+    "loginTime": "2026-05-20T10:34:33.911Z",
+    "status": "FALSE"
+  },
+  {
+    "userId": "1779792613897",
+    "email": "test2@op.pl",
+    "loginTime": "2026-05-26T10:50:25.503Z",
+    "logoutTime": "2026-05-26T10:50:45.699Z",
+    "status": "SUCCESS"
+  },
+  {
+    "userId": "1779792613897",
+    "email": "test2@op.pl",
+    "loginTime": "2026-05-26T10:51:02.479Z",
+    "logoutTime": "2026-05-26T10:51:19.938Z",
+    "status": "SUCCESS"
+  },
+  {
+    "userId": "1779792977445",
+    "email": "maks@wp.pl",
+    "loginTime": "2026-05-26T10:56:21.032Z",
+    "logoutTime": "2026-05-26T11:14:13.592Z",
+    "status": "SUCCESS"
+  },
+  {
+    "userId": "1779794067577",
+    "email": "michal@op.pl",
+    "loginTime": "2026-05-26T11:14:33.091Z",
+    "logoutTime": null,
+    "status": "FALSE"
+  },
+  {
+    "userId": "1781182973619",
+    "email": "test123@op.pl",
+    "loginTime": "2026-06-11T13:02:56.832Z",
+    "logoutTime": null,
+    "status": "SUCCESS"
+  }
+]
